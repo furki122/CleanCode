@@ -1,0 +1,24 @@
+<svg width="64" height="64" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradFav" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="50%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <path
+    d="M350 120 A160 160 0 1 0 350 392"
+    fill="none"
+    stroke="url(#gradFav)"
+    stroke-width="48"
+    stroke-linecap="round"
+  />
+  <text
+    x="256"
+    y="285"
+    text-anchor="middle"
+    font-size="120"
+    font-family="Arial, Helvetica, sans-serif"
+    fill="url(#gradFav)"
+  >&lt;/&gt;</text>
+</svg>

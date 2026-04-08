@@ -1,0 +1,32 @@
+{
+  "name": "cleancode-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "dev:alt": "next dev -p 3001",
+    "dev:fresh": "npm run clean && next dev -p 3000",
+    "dev:fix": "npx --yes kill-port 3000 && npm run clean && next dev -p 3000",
+    "dev:win": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/dev-fix-windows.ps1",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "clean": "node -e \"require('fs').rmSync('.next',{recursive:true,force:true});\""
+  },
+  "dependencies": {
+    "@libsql/client": "^0.17.2",
+    "jose": "^6.2.2",
+    "next": "15.5.14",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "resend": "^4.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "eslint": "^9.17.0",
+    "eslint-config-next": "15.5.14",
+    "typescript": "^5.7.2"
+  }
+}
